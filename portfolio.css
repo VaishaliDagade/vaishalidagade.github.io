@@ -973,6 +973,28 @@ details[open] > summary > svg {
 .teaching p:not(.eyebrow) {
   font-size: 14px;
 }
+.teaching-roles {
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.teaching-roles dt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  font-weight: 700;
+}
+.teaching-roles dt span {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.teaching-roles dd {
+  margin: 2px 0 12px;
+  color: var(--muted);
+}
 .teaching .text-link {
   margin-top: 20px;
 }

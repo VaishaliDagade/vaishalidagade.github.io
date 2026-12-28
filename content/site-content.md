@@ -43,7 +43,9 @@ Keep concise and employer-focused:
 - Sharp Formwork - Structural Design Engineer.
 - Clancy Global Consultancy - Design Engineer.
 - Bharti Engineering - Structural Designer.
-- RMD Sinhgad and D.Y. Patil - Assistant Professor.
+- RMD Sinhgad School of Engineering, Pune - Assistant Professor, Feb 2013 to Jun 2014.
+- Dr. D. Y. Patil Institute of Engineering and Technology, Pune - Lecturer in Civil Engineering, Jul 2011 to Feb 2013.
+- Government Polytechnic, Washim - Guest Lecturer, 1999-2000 through 2001-2002 (three academic sessions).
 - COEP / Savitribai Phule Pune University - Ph.D. research.
 - FIRST Robotics / SkyWindFarm - Mentor and research support.
 

@@ -46,8 +46,9 @@ or inspiration before use.
 Generated industrial drawings and unconfirmed mode-shape figures are no longer
 presented on the refreshed portfolio pages as project/research evidence.
 
-The resume and LinkedIn disagree on the end date of the RMD Sinhgad appointment.
-The new homepage lists the institution and role without adding disputed dates.
+The homepage and both public resumes list the teaching appointments separately.
+The RMD Sinhgad appointment ended in June 2014. The Washim dates cover three
+academic sessions from 1999-2000 through 2001-2002.
 
 October 2026 portrait update: Vaishali confirmed the likeness of the new
 AI-edited portrait, with the sculpture and blue lanyard removed. The About
