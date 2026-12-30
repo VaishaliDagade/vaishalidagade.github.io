@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Formwork and High-Rise Systems | Vaishali Dagade</title>
-  <meta name="description" content="Selected structural engineering case study on aluminum and wood formwork, high-rise RCC systems, shop drawings, load calculations, and site coordination.">
+  <title>T.W. Gardens | Aluminum Formwork | Vaishali Dagade</title>
+  <meta name="description" content="Compare my SOLIDWORKS model and the on-site aluminum formwork mock-up for Wadhwa’s T.W. Gardens, Towers A and B, in Kandivali East, Mumbai.">
   <link rel="canonical" href="https://vaishalidagade.com/work/formwork-high-rise.html">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=20261002-formwork">
+  <link rel="stylesheet" href="../formwork.css?v=tw-gardens">
+  <script type="module" src="../formwork.js?v=tw-gardens"></script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
   <script type="module" src="../script.js"></script>
 </head>
@@ -32,20 +34,52 @@
   </header>
 
   <main>
-    <section class="case-hero">
-      <div>
-        <p class="eyebrow">Case study | Formwork + high-rise systems</p>
-        <h1>Aluminum and wood formwork for repeatable concrete construction.</h1>
-        <div class="case-actions">
-          <a class="case-link" href="../index.html#aluminum">Back to aluminum formwork</a>
+    <section class="tw-project" id="tw-gardens" aria-labelledby="tw-title">
+      <div class="tw-inner">
+        <div class="tw-meta">
+          <span>Aluminum formwork <span aria-hidden="true">/</span> Kandivali East, Mumbai</span>
+          <a href="../index.html#aluminum"><span aria-hidden="true">←</span> Back to portfolio</a>
+        </div>
+        <h1 id="tw-title">T.W. Gardens, <em>Towers A &amp; B</em></h1>
+        <p class="tw-intro">I designed the wall and slab formwork for Wadhwa’s residential towers in SOLIDWORKS. The site team built the mock-up with the aluminum panels used for construction.</p>
+        <div class="tw-pair">
+          <figure>
+            <a class="tw-image" href="../assets/images/projects/03-formwork-3d-model.jpg" aria-label="Enlarge the SOLIDWORKS model">
+              <img src="../assets/images/projects/03-formwork-3d-model.jpg" width="800" height="675"
+                alt="SOLIDWORKS model showing yellow wall forms, blue corners and purple slab panels above the door openings.">
+              <span class="tw-expand" aria-hidden="true"><i data-lucide="expand"></i></span>
+            </a>
+            <figcaption>
+              <h2><span>01</span> SOLIDWORKS model</h2>
+              <p>The yellow wall panels frame the door openings. The purple panels form the underside of the slab.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <a class="tw-image" href="../assets/images/projects/06-formwork-installation.jpg" aria-label="Enlarge the on-site mock-up">
+              <img src="../assets/images/projects/06-formwork-installation.jpg" width="800" height="600"
+                alt="Actual aluminum wall panels assembled around door openings at T.W. Gardens, with reinforcing bars projecting above them.">
+              <span class="tw-expand" aria-hidden="true"><i data-lucide="expand"></i></span>
+            </a>
+            <figcaption>
+              <h2><span>02</span> On-site mock-up</h2>
+              <p>The assembled panels show how the corners and door openings fit together around the wall reinforcement.</p>
+            </figcaption>
+          </figure>
         </div>
       </div>
-      <img src="../assets/images/projects/03-formwork-3d-model.jpg" alt="Color-coded 3D aluminum formwork model">
+      <dialog class="tw-viewer" aria-labelledby="tw-enlarged-title">
+        <div class="tw-bar">
+          <strong id="tw-enlarged-title" aria-live="polite"></strong>
+          <form method="dialog"><button aria-label="Close enlarged image" autofocus>×</button></form>
+        </div>
+        <img alt="">
+        <button type="button" class="tw-switch"></button>
+      </dialog>
     </section>
 
     <section class="case-copy">
       <div>
-        <h2>Design packages that move from model to site.</h2>
+        <h2>Designing a reusable formwork system.</h2>
         <p>
           I founded Vardhaman Engineers and Consultants after years of hands-on formwork design practice.
           My work covered aluminum and wood formwork systems for high-rise residential, commercial, and
@@ -67,7 +101,7 @@
       <aside class="case-stats" aria-label="Project facts">
         <div class="case-stat">
           <strong>Representative work</strong>
-          <span>TWG Garden Towers, Pristine Tower, Prudentia Tower, IREO Housing Project, and multi-building formwork assignments.</span>
+          <span>T.W. Gardens (Towers A and B), Pristine Tower, Prudentia Tower, IREO Housing Project, and multi-building formwork assignments.</span>
         </div>
         <div class="case-stat">
           <strong>Systems</strong>
@@ -75,7 +109,7 @@
         </div>
         <div class="case-stat">
           <strong>Tools</strong>
-          <span>STAAD Pro, SolidWorks, AutoCAD, Excel design sheets, project drawings, and site sketches.</span>
+          <span>STAAD.Pro, SOLIDWORKS, AutoCAD, Excel design sheets, project drawings, and site sketches.</span>
         </div>
       </aside>
     </section>
@@ -88,10 +122,6 @@
       <figure>
         <img src="../assets/images/projects/ireo-formwork.jpg" alt="Formwork installation at the IREO Housing Project, Gurgaon">
         <figcaption>IREO Housing Project, Gurgaon: aluminum formwork for residential construction.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/images/projects/03-formwork-3d-model.jpg" alt="Detailed 3D aluminum formwork model for construction coordination">
-        <figcaption>Detailed model views supported field clarifications and kept design intent buildable.</figcaption>
       </figure>
       <figure class="diagram-card" id="aluminum-formwork-component">
         <img src="../assets/images/projects/13-aluminum-formwork-component.jpg" alt="Aluminum formwork component with connection holes">
