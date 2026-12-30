@@ -3,6 +3,7 @@ html:has(#about:target){scroll-padding-top:0;scroll-behavior:auto}
 #about{padding-top:clamp(22px,3vw,48px)}
 #about .about-layout{
  --photo:25%;
+ --portrait-background:linear-gradient(110deg,#fffdfa 4%,#fdf8f1 49%,#f6e8db 94%,#f4e4d8);
  --gap:clamp(30px,5.3vw,78px);
  --edge:clamp(26px,4vw,58px);
  --block:clamp(26px,3.3vw,46px);
@@ -27,14 +28,17 @@ html:has(#about:target){scroll-padding-top:0;scroll-behavior:auto}
 #about .details>p:not(.about-lede){font-size:clamp(15px,1.15vw,16px);line-height:1.58;color:#455b57;margin-top:15px;text-wrap:pretty}
 #about.about-section .about-layout{
  border-radius:18px;overflow:hidden;grid-template-columns:1fr auto var(--photo);
- background:linear-gradient(110deg,#fffdfa 4%,#fdf8f1 49%,#f6e8db 94%,#f4e4d8);
+ background:var(--portrait-background);
 }
 #about.about-section .portrait-view{
  position:absolute;inset:auto 0 0 auto;grid-row:auto;grid-column:auto;width:var(--photo);z-index:-1;
  mask-image:linear-gradient(100deg,transparent 0%,#000 21%),linear-gradient(to right,transparent,#000 3.4%),linear-gradient(to bottom,transparent,#000 7%);
  mask-composite:intersect,intersect;
 }
-#about.about-section .portrait-view img{border-radius:0}
+/* Keep the original scale and crop just below the bow. */
+#about.about-section .portrait-view img{
+ display:block;aspect-ratio:85/84;object-fit:cover;object-position:50% 0;border-radius:0;
+}
 #about.about-section .intro,#about.about-section .details{grid-column:1/3;margin-left:var(--edge);margin-right:clamp(18px,2.6vw,42px)}
 #about.about-section .about-story .eyebrow{display:flex;align-items:center;gap:15px}
 #about.about-section .about-story .eyebrow:after{content:"";width:54px;height:1px;background:#7da698}
@@ -66,7 +70,7 @@ html:has(#about:target){scroll-padding-top:0;scroll-behavior:auto}
  #about.about-section .intro{grid-column:1;grid-row:1;margin:0 5px 0 var(--edge);align-self:center;padding-block:24px}
  #about.about-section .portrait-view{
   position:relative;grid-column:2;grid-row:1;align-self:center;width:100%;max-width:none;inset:auto;
-  mask-image:linear-gradient(to right,transparent,#000 20%),linear-gradient(to bottom,transparent,#000 7%,#000 79%,transparent 100%);
+  mask-image:linear-gradient(to right,transparent,#000 20%),linear-gradient(to bottom,transparent,#000 7%,#000 90%,transparent 100%);
   mask-composite:intersect;
  }
  #about.about-section .details{margin-inline:var(--edge);grid-column:1/-1}
@@ -116,4 +120,23 @@ html:has(#about:target){scroll-padding-top:0;scroll-behavior:auto}
  #about .profile-row:nth-child(1) .resource-list{display:grid;grid-template-columns:1fr 1fr;column-gap:6px}
 
  #about .profile-row:nth-child(2) .resource-list{display:flex;column-gap:18px;row-gap:6px;flex-wrap:wrap}
+}
+
+/* Keep the signature and LinkedIn accessible below the blended panel. */
+@media(min-width:721px){
+ #about.about-section .about-layout{background:none;border-radius:0;overflow:visible}
+ #about.about-section .about-layout::before{
+  content:"";position:absolute;inset:0;grid-area:1 / 1 / 3 / -1;z-index:-2;border-radius:18px;
+  background:var(--portrait-background);
+ }
+ #about.about-section .details{padding-bottom:var(--block)}
+ #about.about-section .portrait-view{
+  grid-area:1 / 3 / 3 / 4;position:relative;width:100%;align-self:end;
+  overflow:hidden;border-bottom-right-radius:18px;
+ }
+ #about.about-section .portrait figcaption{
+  grid-column:1/3;align-self:center;margin:18px 0;flex-flow:row wrap;justify-content:flex-start;align-items:baseline;gap:3px 16px;
+ }
+ #about.about-section .about-story .text-link{grid-column:3;margin:18px 0 16px}
+ #about .profile-resources{margin-top:0}
 }
