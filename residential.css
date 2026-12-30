@@ -23,3 +23,75 @@
   color: var(--ink);
   margin-bottom: 4px;
 }
+
+/* Show the original, wide project views without cropping the sides. */
+.buildings-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+  min-height: 0;
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+.buildings-hero h1 {
+  max-width: 22ch;
+  font-size: clamp(2rem, 3.4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.buildings-hero figure {
+  margin: 0;
+  width: 100%;
+  max-width: 480px;
+  justify-self: end;
+}
+.buildings-hero figcaption {
+  margin-top: .6rem;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.5;
+}
+.buildings-hero img,
+.buildings-gallery img {
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+.buildings-hero img,
+#roof-profile img {
+  filter: url("#daylight");
+}
+.buildings-hero,
+#roof-profile {
+  scroll-margin-top: 160px;
+}
+html:has(.buildings-hero:target, #roof-profile:target) {
+  scroll-behavior: auto;
+}
+
+/* Proportional columns give the three full renders a common baseline. */
+@media (min-width: 881px) {
+  .buildings-gallery {
+    grid-template-columns: minmax(0, 327fr) minmax(0, 328fr) minmax(0, 493fr);
+  }
+}
+@media (min-width: 581px) and (max-width: 880px) {
+  .buildings-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 880px) {
+  .buildings-hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .buildings-hero figure {
+    justify-self: start;
+  }
+  .buildings-gallery #roof-profile {
+    grid-column: 1 / -1;
+    justify-self: center;
+    max-width: 420px;
+    width: 100%;
+  }
+}

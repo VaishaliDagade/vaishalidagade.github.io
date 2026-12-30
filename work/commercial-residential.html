@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://vaishalidagade.com/work/commercial-residential.html">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../residential.css?v=20261001-bungalow">
+  <link rel="stylesheet" href="../residential.css?v=20261230-daylight">
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
   <script type="module" src="../script.js"></script>
 </head>
@@ -33,7 +33,19 @@
   </header>
 
   <main>
-    <section class="case-hero">
+    <!-- Lift shadow detail in the two archive images while preserving whites. -->
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <filter id="daylight" color-interpolation-filters="sRGB">
+          <feComponentTransfer>
+            <feFuncR type="gamma" exponent="0.82"/>
+            <feFuncG type="gamma" exponent="0.82"/>
+            <feFuncB type="gamma" exponent="0.82"/>
+          </feComponentTransfer>
+        </filter>
+      </defs>
+    </svg>
+    <section class="case-hero buildings-hero" id="gurgaon">
       <div>
         <p class="eyebrow">Case study | Buildings</p>
         <h1>Commercial and residential structures from analysis to drawings.</h1>
@@ -41,7 +53,10 @@
           <a class="case-link" href="../index.html#concrete">Back to concrete structures</a>
         </div>
       </div>
-      <figure><img src="../assets/images/projects/gurgaon-construction.jpg" alt="Concrete construction and reinforcement at a Gurgaon site"><figcaption>Gurgaon construction project / Project photograph archive</figcaption></figure>
+      <figure>
+        <img src="../assets/images/projects/gurgaon-construction.jpg" width="300" height="145" alt="Concrete stairs at left, vertical reinforcement above the floor and wall formwork at right">
+        <figcaption>Concrete formwork and reinforcement on site in Gurgaon, India.</figcaption>
+      </figure>
     </section>
 
     <section class="case-copy">
@@ -81,7 +96,7 @@
       </aside>
     </section>
 
-    <section class="case-gallery" aria-label="Commercial and residential images">
+    <section class="case-gallery buildings-gallery" aria-label="Commercial and residential images">
       <figure class="bungalow-gallery-feature" id="bungalow">
         <a href="../assets/images/projects/residential-bungalow.jpg" aria-label="Open the full-size residential bungalow photograph">
           <img src="../assets/images/projects/residential-bungalow.jpg" alt="Completed residential bungalow with pitched roofs, balconies, and a covered entrance" width="1840" height="1232" loading="lazy">
@@ -89,16 +104,16 @@
         <figcaption><strong>Residential bungalow</strong>Complete structural design by Vaishali Dagade.</figcaption>
       </figure>
       <figure>
-        <img src="../assets/images/projects/07-residential-render.jpg" alt="Residential building render">
+        <img src="../assets/images/projects/07-residential-render.jpg" width="327" height="275" alt="Residential building render">
         <figcaption>Residential work included coordinated structure, drawings, and constructability review.</figcaption>
       </figure>
       <figure>
-        <img src="../assets/images/projects/08-villa-render.jpg" alt="Villa render">
+        <img src="../assets/images/projects/08-villa-render.jpg" width="328" height="275" alt="Villa render">
         <figcaption>Villa and premium housing work required detail coordination at a smaller scale.</figcaption>
       </figure>
-      <figure>
-        <img src="../assets/images/projects/11-residence-section-render.jpg" alt="Residential section render">
-        <figcaption>Sectional thinking helped align framing, architecture, and construction constraints.</figcaption>
+      <figure id="roof-profile">
+        <img src="../assets/images/projects/11-residence-section-render.jpg" width="260" height="145" alt="Side view of a house with curved roofs over two wings at different elevations">
+        <figcaption>The residential rendering shows how the curved roofs follow the slope of the site.</figcaption>
       </figure>
     </section>
   </main>
