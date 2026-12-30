@@ -8,8 +8,8 @@
   <link rel="canonical" href="https://vaishalidagade.com/work/formwork-high-rise.html">
   <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css?v=20261002-formwork">
-  <link rel="stylesheet" href="../formwork.css?v=tw-gardens">
-  <script type="module" src="../formwork.js?v=tw-gardens"></script>
+  <link rel="stylesheet" href="../formwork.css?v=ireo-980">
+  <script type="module" src="../formwork.js?v=ireo-980"></script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
   <script type="module" src="../script.js"></script>
 </head>
@@ -38,7 +38,10 @@
       <div class="tw-inner">
         <div class="tw-meta">
           <span>Aluminum formwork <span aria-hidden="true">/</span> Kandivali East, Mumbai</span>
-          <a href="../index.html#aluminum"><span aria-hidden="true">←</span> Back to portfolio</a>
+          <nav aria-label="Formwork projects">
+            <a href="#ireo">IREO Uptown ↓</a>
+            <a href="../index.html#aluminum">Back to portfolio</a>
+          </nav>
         </div>
         <h1 id="tw-title">T.W. Gardens, <em>Towers A &amp; B</em></h1>
         <p class="tw-intro">I designed the wall and slab formwork for Wadhwa’s residential towers in SOLIDWORKS. The site team built the mock-up with the aluminum panels used for construction.</p>
@@ -72,8 +75,16 @@
           <strong id="tw-enlarged-title" aria-live="polite"></strong>
           <form method="dialog"><button aria-label="Close enlarged image" autofocus>×</button></form>
         </div>
-        <img alt="">
-        <button type="button" class="tw-switch"></button>
+        <div class="zoom-frame" tabindex="0" aria-label="Enlarged view. Scroll or drag to pan when zoomed.">
+          <img alt="">
+        </div>
+        <div class="zoom-tools">
+          <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+          <button type="button" data-zoom="fit" aria-label="Fit image to window">Fit</button>
+          <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+          <output aria-live="polite">100%</output>
+          <button type="button" class="tw-switch"></button>
+        </div>
       </dialog>
     </section>
 
@@ -114,17 +125,40 @@
       </aside>
     </section>
 
+    <section id="ireo" aria-labelledby="ireo-title">
+      <div class="tw-inner">
+        <div class="tw-meta">
+          <span>Sharp Formwork <span aria-hidden="true">/</span> Gurgaon, India</span>
+          <a href="#tw-gardens">T.W. Gardens ↑</a>
+        </div>
+        <h2 id="ireo-title">IREO Uptown</h2>
+        <p class="tw-intro">I prepared the wall and slab formwork layouts for each apartment and tower. I matched each layout to a packing list so the site team could identify the panels for each unit.</p>
+        <figure>
+          <a class="tw-image" href="../assets/images/projects/ireo-formwork-gurgaon.jpg" aria-label="Enlarge IREO Uptown formwork" data-title="IREO Uptown · Gurgaon">
+            <img src="../assets/images/projects/ireo-formwork-gurgaon.jpg" width="980" height="416" alt="Red wall and slab formwork panels assembled around door and window openings at IREO Uptown.">
+            <span class="tw-expand" aria-hidden="true"><i data-lucide="expand"></i></span>
+          </a>
+          <figcaption>
+            <span>Wall and slab panels assembled around the door and window openings.</span>
+            <a href="https://www.sharpeng.com/images/content/slide-8.jpg" target="_blank" rel="noopener noreferrer">Photo source · Sharp Engineers ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="case-gallery formwork-gallery" aria-label="Formwork project images">
       <figure>
-        <img src="../assets/images/projects/aluminum-formwork-site.jpg" alt="Aluminum formwork assembly at a construction site">
+        <a class="tw-image" href="../assets/images/projects/aluminum-formwork-site.jpg" data-title="Aluminum wall and slab formwork" aria-label="Enlarge aluminum wall and slab formwork">
+          <img width="1920" height="800" src="../assets/images/projects/aluminum-formwork-site.jpg" alt="Aluminum formwork assembly at a construction site">
+          <span class="tw-expand" aria-hidden="true"><i data-lucide="expand"></i></span>
+        </a>
         <figcaption>Aluminum wall and slab formwork from the project photograph archive.</figcaption>
       </figure>
-      <figure>
-        <img src="../assets/images/projects/ireo-formwork.jpg" alt="Formwork installation at the IREO Housing Project, Gurgaon">
-        <figcaption>IREO Housing Project, Gurgaon: aluminum formwork for residential construction.</figcaption>
-      </figure>
       <figure class="diagram-card" id="aluminum-formwork-component">
-        <img src="../assets/images/projects/13-aluminum-formwork-component.jpg" alt="Aluminum formwork component with connection holes">
+        <a class="tw-image" href="../assets/images/projects/13-aluminum-formwork-component.jpg" data-title="Aluminum formwork component" aria-label="Enlarge aluminum formwork component">
+          <img width="400" height="300" src="../assets/images/projects/13-aluminum-formwork-component.jpg" alt="Aluminum formwork component with connection holes">
+          <span class="tw-expand" aria-hidden="true"><i data-lucide="expand"></i></span>
+        </a>
         <figcaption>Aluminum formwork component from the project portfolio.</figcaption>
       </figure>
     </section>
