@@ -1,5 +1,5 @@
 /* About section: blended portrait and profile links. */
-html:has(#about:target){scroll-padding-top:0}
+html:has(#about:target){scroll-padding-top:0;scroll-behavior:auto}
 #about{padding-top:clamp(22px,3vw,48px)}
 #about .about-layout{
  --photo:25%;
@@ -62,12 +62,16 @@ html:has(#about:target){scroll-padding-top:0}
  #about .about-story .eyebrow{font-size:10px;margin-bottom:10px}
  #about .about-story .about-lede{font-size:17px}
  #about .details>p:not(.about-lede){font-size:15px}
-#about.about-section .about-layout{grid-template-columns:1fr var(--photo);grid-template-rows:auto auto auto auto;border-radius:14px}
- #about.about-section .intro,#about.about-section .details{margin-inline:var(--edge)}
- #about.about-section .intro{margin-bottom:18px}
- #about.about-section .portrait figcaption{grid-row:3;grid-column:1;margin:max(21px,calc((100vw - 32px) * .31 - 91px)) 0 0 var(--edge)}
- #about.about-section .about-story .text-link{grid-row:4;grid-column:1;justify-self:start;margin:13px 0 22px var(--edge)}
- #about.about-section .portrait-view{max-width:none}
+ #about.about-section .about-layout{grid-template-columns:minmax(0,1fr) var(--photo);grid-template-rows:auto auto auto auto;border-radius:14px}
+ #about.about-section .intro{grid-column:1;grid-row:1;margin:0 5px 0 var(--edge);align-self:center;padding-block:24px}
+ #about.about-section .portrait-view{
+  position:relative;grid-column:2;grid-row:1;align-self:center;width:100%;max-width:none;inset:auto;
+  mask-image:linear-gradient(to right,transparent,#000 20%),linear-gradient(to bottom,transparent,#000 7%,#000 79%,transparent 100%);
+  mask-composite:intersect;
+ }
+ #about.about-section .details{margin-inline:var(--edge);grid-column:1/-1}
+ #about.about-section .portrait figcaption{grid-row:3;grid-column:1/-1;margin:21px 0 0 var(--edge)}
+ #about.about-section .about-story .text-link{grid-row:4;grid-column:1/-1;justify-self:start;margin:13px 0 22px var(--edge)}
  #about.about-section .portrait figcaption span:first-child{font-size:16px}
 }
 @media(max-width:390px){

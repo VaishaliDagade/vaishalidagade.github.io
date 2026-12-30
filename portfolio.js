@@ -39,6 +39,16 @@
   mobile.addEventListener("change", syncMenu);
   syncMenu();
 
+  // Anchor to the portrait after fonts and the project gallery have settled.
+  if (location.hash === "#about") {
+    window.addEventListener("load", async () => {
+      await document.fonts.ready;
+      if (location.hash === "#about") {
+        document.getElementById("about")?.scrollIntoView({ behavior: "instant", block: "start" });
+      }
+    }, { once: true });
+  }
+
   const sections = [...document.querySelectorAll("main > section[id]")];
   const navLinks = [...menu.querySelectorAll("a")];
   if ("IntersectionObserver" in window) {
